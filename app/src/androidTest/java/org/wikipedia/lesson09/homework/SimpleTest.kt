@@ -83,7 +83,7 @@ class SimpleTest : TestCase() {
                         }
                     }
 
-                    step("6. Проверяет, что блок Featured Article не отображается на экране Explore)") {
+                    step("Проверяет, что блок Featured Article не отображается на экране Explore)") {
                         ExploreScreen {
                             featuredArticleHeader.doesNotExist()
                         }

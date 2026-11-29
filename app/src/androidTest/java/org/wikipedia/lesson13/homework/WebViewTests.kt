@@ -98,7 +98,7 @@ class WebViewTests: TestCase() {
                 PopupWindowScreen {
                     referenceTitle {
                         isVisible()
-                        hasText("Reference ")
+                        hasText("Reference")
                     }
                     referenceId {
                         isVisible()

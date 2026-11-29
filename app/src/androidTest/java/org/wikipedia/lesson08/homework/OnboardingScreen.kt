@@ -30,6 +30,14 @@ object OnboardingScreen : KScreen<OnboardingScreen>() {
     val skipButton = KButton {
         withId(id = R.id.fragment_onboarding_skip_button)
     }
+
+    val primaryText = KTextView {
+        withId(R.id.primaryTextView)
+    }
+
+    val continueButton = KButton () {
+        withId(R.id.fragment_onboarding_forward_button)
+    }
 }
 
 class PagerItem(matcher: Matcher<View>) : KViewPagerItem<PagerItem>(matcher) {

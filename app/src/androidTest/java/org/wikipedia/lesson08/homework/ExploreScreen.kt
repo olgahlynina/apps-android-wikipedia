@@ -25,6 +25,11 @@ object ExploreScreen : KScreen<ExploreScreen>() {
         withText("Top read")
     }
 
+    val featuredArticleHeader = KTextView {
+        withId(R.id.view_card_header_title)
+        withText("Featured article")
+    }
+
     val items = KRecyclerView(
         builder = {
             withId(R.id.feed_view)
@@ -33,6 +38,7 @@ object ExploreScreen : KScreen<ExploreScreen>() {
             itemType(::SearchItem)
             itemType(::CustomizeItem)
             itemType(::DateItem)
+            itemType(::FeaturedArticleItem)
         }
     )
 
